@@ -1,0 +1,7 @@
+# Librerías principales para MicroPython
+micropython-umqtt.simple
+micropython-urequests
+micropython-ntptime
+micropython-bme280
+hx711-micropython
+mpu6050-esp32
